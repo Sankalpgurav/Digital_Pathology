@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Machine Learning models
+model/
+
+# Large datasets
+Multi_Cancer/
+Flattened_Cancer_Stages/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

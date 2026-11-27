@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diagnosis Result</title>
+</head>
+<body>
+    <h1>Diagnosis Result</h1>
+
+    {% if image_filename %}
+    <h3>Uploaded Image</h3>
+    <img src="{{ url_for('static', filename='uploads/' + image_filename) }}" alt="Uploaded Image" width="300">
+    {% endif %}
+
+    <p><strong>Cancer Type:</strong> {{ cancer_type }}</p>
+    <p><strong>Stage/Classification:</strong> {{ stage }}</p>
+    <p><strong>Confidence:</strong> {{ confidence }}%</p>
+
+    <br>
+    <a href="/">Go Back</a>
+</body>
+</html>
